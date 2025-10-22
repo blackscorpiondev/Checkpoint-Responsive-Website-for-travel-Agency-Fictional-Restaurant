@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agence de Voyage - VoyagePro</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    
+    <style>
+        .hero-section {
+            background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('https://png.pngtree.com/thumb_back/fw800/background/20241210/pngtree-picturesque-road-landscape-perfect-for-a-trip-hd-wallpaper-image_16745269.jpg') no-repeat center center;
+            background-size: cover;
+            height: 70vh; 
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-shadow: 1px 1px 3px rgba(0,0,0,0.7);
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+            <div class="container">
+                <a class="navbar-brand" href="#">🌍 VoyagePro</a>
+                
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="#accueil">Accueil</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#destinations">Destinations</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#circuits">Circuits</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#contact">Contact</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+
+        <section id="accueil" class="hero-section text-center">
+            <div class="container">
+                <h1 class="display-3 fw-bold">Explorez le Monde</h1>
+                <p class="lead fs-4">Votre aventure de rêve commence ici.</p>
+                <a href="#destinations" class="btn btn-primary btn-lg mt-3">Découvrir nos offres</a>
+            </div>
+        </section>
+
+        <section id="destinations" class="py-5">
+            <div class="container">
+                <h2 class="text-center mb-4">Destinations Populaires</h2>
+                
+                <div class="row">
+                    
+                    <div class="col-lg-4 col-md-6 mb-4">
+                        <div class="card h-100 shadow-sm">
+                            <img src="https://images.unsplash.com/photo-1583265266785-aab9e443ee68?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8cGFyaXMlMkMlMjBmcmFuY2V8ZW58MHx8MHx8fDA%3D&fm=jpg&q=60&w=3000" class="card-img-top" alt="Paris">
+                            <div class="card-body">
+                                <h5 class="card-title">Paris, France</h5>
+                                <p class="card-text">Découvrez la ville lumière, ses musées et sa gastronomie.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-4 col-md-6 mb-4">
+                        <div class="card h-100 shadow-sm">
+                            <img src="https://destinationjapon.fr/wp-content/uploads/2019/09/tokyo_shinjuku_blog.jpg" class="card-img-top" alt="Tokyo">
+                            <div class="card-body">
+                                <h5 class="card-title">Tokyo, Japon</h5>
+                                <p class="card-text">Un mélange fascinant de tradition millénaire et de modernité.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-4 col-md-6 mb-4">
+                        <div class="card h-100 shadow-sm">
+                            <img src="https://media.istockphoto.com/id/675172642/fr/photo/pura-ulun-temple-de-danu-bratan-%C3%A0-bali.jpg?s=612x612&w=0&k=20&c=YSMaEcVTcjh2y3pUFVaAGLvd7nhEw2yfrecRwEchfNU=" class="card-img-top" alt="Bali">
+                            <div class="card-body">
+                                <h5 class="card-title">Bali, Indonésie</h5>
+                                <p class="card-text">L'île des dieux, parfaite pour la détente et l'aventure.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                </div> </div>
+        </section>
+
+        <section id="circuits" class="py-5 bg-light">
+            <div class="container">
+                <h2 class="text-center mb-4">Nos Circuits Organisés</h2>
+                
+                <div class="row">
+                    <div class="col-md-10 mx-auto">
+                        
+                        <div class="accordion" id="accordionCircuits">
+                          
+                          <div class="accordion-item">
+                            <h2 class="accordion-header" id="headingOne">
+                              <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                                <strong>Aventure en Asie du Sud-Est (15 jours)</strong>
+                              </button>
+                            </h2>
+                            <div id="collapseOne" class="accordion-collapse collapse show" aria-labelledby="headingOne" data-bs-parent="#accordionCircuits">
+                              <div class="accordion-body">
+                                Une brève description de ce voyage incroyable. Explorez la Thaïlande, le Vietnam et le Cambodge.
+                                <br>
+                                <a href="#" class="btn btn-sm btn-outline-primary mt-2">Voir les détails</a>
+                              </div>
+                            </div>
+                          </div>
+                          
+                          <div class="accordion-item">
+                            <h2 class="accordion-header" id="headingTwo">
+                              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                                <strong>Merveilles de l'Italie (10 jours)</strong>
+                              </button>
+                            </h2>
+                            <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo" data-bs-parent="#accordionCircuits">
+                              <div class="accordion-body">
+                                De Rome à Venise en passant par Florence. Un voyage culturel et gastronomique inoubliable.
+                                <br>
+                                <a href="#" class="btn btn-sm btn-outline-primary mt-2">Voir les détails</a>
+                              </div>
+                            </div>
+                          </div>
+                          
+                          <div class="accordion-item">
+                            <h2 class="accordion-header" id="headingThree">
+                              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                                <strong>Safari au Kenya (7 jours)</strong>
+                              </button>
+                            </h2>
+                            <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree" data-bs-parent="#accordionCircuits">
+                              <div class="accordion-body">
+                                Découvrez la faune spectaculaire du Masai Mara et les paysages à couper le souffle du Kenya.
+                                <br>
+                                <a href="#" class="btn btn-sm btn-outline-primary mt-2">Voir les détails</a>
+                              </div>
+                            </div>
+                          </div>
+                          
+                        </div> </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="py-5">
+            <div class="container">
+                <h2 class="text-center mb-4">Planifiez Votre Voyage</h2>
+                
+                <div class="row">
+                    <div class="col-md-8 mx-auto">
+                        <form action="#" method="POST">
+                            <div class="mb-3">
+                                <label for="name" class="form-label">Nom complet</label>
+                                <input type="text" class="form-control" id="name" required>
+                            </div>
+                            
+                            <div class="mb-3">
+                                <label for="email" class="form-label">Adresse électronique</label>
+                                <input type="email" class="form-control" id="email" required>
+                            </div>
+                            
+                            <div class="mb-3">
+                                <label for="destination" class="form-label">Destination d'intérêt</label>
+                                <select class="form-select" id="destination">
+                                    <option selected>Choisissez une destination...</option>
+                                    <option value="paris">Paris, France</option>
+                                    <option value="tokyo">Tokyo, Japon</option>
+                                    <option value="bali">Bali, Indonésie</option>
+                                    <option value="autre">Autre...</option>
+                                </select>
+                            </div>
+                            
+                            <div class="mb-3">
+                                <label for="message" class="form-label">Votre Message</label>
+                                <textarea class="form-control" id="message" rows="5"></textarea>
+                            </div>
+                            
+                            <div class="text-center">
+                                <button type="submit" class="btn btn-primary btn-lg">Envoyer la demande</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-dark text-white text-center py-4">
+        <div class="container">
+            <p class="mb-2">&copy; 2025 VoyagePro. Tous droits réservés.</p>
+            
+            <div>
+                <a href="#" class="text-white me-3 fs-4"><i class="bi bi-facebook"></i></a>
+                <a href="#" class="text-white me-3 fs-4"><i class="bi bi-instagram"></i></a>
+                <a href="#" class="text-white fs-4"><i class="bi bi-twitter-x"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+</body>
+</html>
